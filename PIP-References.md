@@ -1,13 +1,12 @@
-# PIP references
 
-**Install a pip3 package**
+Install a pip3 package
 
 `pip3 install <packagename>`
 
 
 ***
 
-**Check installed packages**
+Check installed packages
 
 `pip list`
 
@@ -17,7 +16,7 @@ or
 
 ***
 
-**Find one particular package**
+Find one particular package
 
 `pip3 list | grep <packagename>`
 
@@ -28,19 +27,19 @@ e.g.
 
 ***
 
-**Find outdated packages**
+Find outdated packages
 
 `pip3 list outdated`
 
 ***
 
-**Upgrade a package**
+Upgrade a package
 
 `pip3 install --upgrade <packagename>`
 
 ***
 
-**Upgrade a package to a specific version**
+Upgrade a package to a specific version
 
 `pip3 install --upgrade <packagename==version>`
 
