@@ -35,6 +35,7 @@ To launch Jupyter Notebook:
 
 It should directly lead to Jupyter Lab or Notebook in the default web browser. Else, follow the link provided in the command prompt. 
 
+![image](https://user-images.githubusercontent.com/70011262/96062962-a47d3980-0ee2-11eb-9d11-e3d1150a523a.png)
 
-
+In the above image the link (URL) is: `http://localhost:8888/?token=d9d7b0631b4b824eca4b47e70bc459e2334b2e4e612a9c02`
 ***
